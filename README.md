@@ -36,7 +36,6 @@ Basically a professional Pattern Spotter and a Pipeline Builder. 🛠️ If ther
 - I enjoy reading non-fictional books 📚 🧠
 - I'm an avid lover of martial arts :boxing_glove: 
 - Debating with my friend on what makes a good (or bad) film 🎥 :tv:
-- I love music so much I started DJ-ing 🎧
  
  
 📫  How to reach me:
